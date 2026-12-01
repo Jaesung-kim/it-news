@@ -30,3 +30,40 @@
 - 기업들에 중국 노출 재평가와 공급망 점검을 권했다.
 
 [상세](../../../articles/2026/12/01/us-advisory-china-decrees-business-risk.md) · [원문](https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html) · CNBC
+
+## 오후 (17:00)
+
+### 바클레이스 "11월 유럽 증시가 미국 앞서…AI 비중 큰 시장 타격", 주식 자금 유입은 3000억달러 넘어 사상 최대
+- 바클레이스는 11월 유럽 주식이 미국보다 좋았다고 정리했다.
+- 나스닥이 크게 밀렸고 한국·대만도 AI 쏠림으로 역풍을 맞았다.
+- 바클레이스는 롱온리 매수가 많아 매도가 덜 끝났다고 봤다.
+
+[상세](../../../articles/2026/12/01/barclays-november-europe-outperforms-us-ai.md) · [원문](https://www.investing.com/news/stock-market-news/europe-outpaces-the-us-as-aiexposed-markets-bear-the-brunt-5057594) · Investing.com
+
+### 후티, 리야드 향해 순항미사일·드론 발사…사우디 연합군 "모두 요격", 브렌트유 12월 1일 약 1% 올라 91.3달러
+- 사우디 연합군은 후티가 리야드로 쏜 미사일과 드론을 요격했다.
+- 주말 사이 호르무즈 해협에서 선박 최소 3척이 공격받았다.
+- 12월 1일 브렌트유는 91.3달러, WTI는 83.1달러로 올랐다.
+
+[상세](../../../articles/2026/12/01/houthi-missiles-riyadh-oil-brent.md) · [원문](https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html) · CNBC
+
+### '해방의 날' 관세 이긴 리버티저스티스센터, 트럼프 새 301조 관세에도 소송 검토…"세수 목표 위해 관세 쓰면 안 돼"
+- 미 행정부는 중국·EU 등 14개 경제권에 301조 관세를 제안했다.
+- 새 관세는 공청회를 거쳐 빨라야 1월에 시행될 전망이다.
+- 리버티저스티스센터는 최종 내용을 보고 소송 여부를 정한다.
+
+[상세](../../../articles/2026/12/01/liberty-justice-center-section-301-tariff-suit.md) · [원문](https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html) · CNBC
+
+### 中 해외투자 새 규정 12월 1일 시행…금액 상관없이 10영업일 전 신고, AI·반도체·전기차·배터리 해외 진출 깐깐해져
+- 중국 기업은 금액과 상관없이 해외투자를 미리 신고해야 한다.
+- 기존 3억달러 기준이 없어지고 심사는 20영업일 안팎 걸린다.
+- 전문가들은 중국 기업의 해외 거래가 느려질 것으로 봤다.
+
+[상세](../../../articles/2026/12/01/china-outbound-investment-rules-ndrc.md) · [원문](https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html) · CNBC
+
+### 中 겨냥한 EU '메이드 인 유럽' 규정에 도요타·현대차 끼일 판…일본·한국은 차 조립 인정 못 받을 수도
+- EU는 현지 생산을 전기차 보조금 조건으로 삼으려 한다.
+- 초안상 일본·한국산 차량 조립은 인정받지 못할 수 있다.
+- 이재명 대통령은 독일 총리에게 동등 대우를 요청했다.
+
+[상세](../../../articles/2026/12/01/made-in-europe-rules-toyota-hyundai.md) · [원문](https://www.investing.com/news/stock-market-news/analysistoyota-and-hyundai-risk-getting-squeezed-by-made-in-europe-rules-aimed-at-china-5057622) · 로이터(Investing.com)
