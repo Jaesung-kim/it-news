@@ -37,3 +37,40 @@
 - 야데니는 고용이 강하면 연준이 0.5%p 올릴 수 있다고 봤다.
 
 [상세](../../../articles/2026/12/04/november-jobs-report-preview.md) · [원문](https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html) · CNBC
+
+## 오후 (17:00)
+
+### 아시아 증시 12월 4일 하락…오픈AI 매출 부진에 AI 투자 우려 재점화, 닛케이 2.76% 급락 마감
+- 닛케이225는 12월 4일 종가 기준 2.76% 내렸다.
+- 오픈AI 매출이 내부 목표에 못 미쳤다는 WSJ 보도가 계기였다.
+- 아시아 거래 중 나스닥100 선물은 1.8%, 코스피는 2.1% 하락했다.
+
+[상세](../../../articles/2026/12/04/asian-stocks-slide-openai-nikkei-dec4.md) · [원문](https://www.investing.com/news/stock-market-news/asian-stocks-slide-as-openai-revenue-shortfall-rekindles-ai-spending-fears-5066099) · Investing.com
+
+### 인도중앙은행, 기준금리 0.5%p 올려 6%…예상(0.25%p)보다 큰 폭, "물가 압력 굳어지고 넓어져"
+- 인도중앙은행이 12월 4일 기준금리를 0.5%p 올려 6%로 정했다.
+- 10월 소매물가는 6.09%로 허용 상한 6%를 처음 넘었다.
+- 스탠다드차타드는 2월 추가 인상과 최종금리 6.25%를 예상했다.
+
+[상세](../../../articles/2026/12/04/rbi-hikes-50bp-to-6-percent.md) · [원문](https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html) · CNBC
+
+### 앤트로픽, 12월 21일 나스닥100 편입…신규 상장사 '빠른 편입' 규정 적용, 주가는 8% 올라 121.04달러
+- 나스닥은 앤트로픽을 12월 21일 개장 전 나스닥100에 넣는다.
+- 상장 뒤 최소 15거래일이면 들어가는 빠른 편입 규정이 쓰였다.
+- 주가는 12월 3일 8% 오른 121.04달러로 첫날 시초가를 넘었다.
+
+[상세](../../../articles/2026/12/04/anthropic-joins-nasdaq-100-fast-entry.md) · [원문](https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html) · CNBC
+
+### 키옥시아, 2조2000억엔 규모 자사주 매입 발표하고 미국 상장 서류 제출…주식 최대 25% 사들인다
+- 키옥시아가 최대 2조2000억엔 규모 자사주 매입을 발표했다.
+- 같은 날 미국 상장을 위한 등록 서류 초안도 제출했다.
+- 회사는 매입으로 공모에 따른 지분 희석을 상쇄하겠다고 밝혔다.
+
+[상세](../../../articles/2026/12/04/kioxia-buyback-us-listing-filing.md) · [원문](https://www.investing.com/news/stock-market-news/kioxia-to-buy-back-up-to-137-bln-shares-files-for-us-listing-5066320) · Investing.com, Reuters(Investing.com)
+
+### 서스퀘해나 "옵션 시장에 연말 급등 대비 대규모 베팅"…테슬라 콜 2660만달러, 지역은행·비트코인엔 하락 대비
+- 서스퀘해나는 옵션 흐름이 연말 급등에 대비하고 있다고 분석했다.
+- 가장 큰 거래는 12월 31일 만기 테슬라 콜 약 2660만달러였다.
+- 지역은행·비트코인 ETF에서는 하락 대비 풋 거래가 몰렸다.
+
+[상세](../../../articles/2026/12/04/susquehanna-year-end-melt-up-options.md) · [원문](https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html) · CNBC
