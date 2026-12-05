@@ -37,3 +37,26 @@
 - 2025년 10월 사상 최고가 대비 하락률은 60%를 넘었다.
 
 [상세](../../../articles/2026/12/05/bitcoin-below-50000-quantum-fears.md) · [원문](https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html) · CNBC
+
+## 오후 (17:00)
+
+### TSMC "애리조나 투자 늘리지 않았다"…1000억달러는 기존 2650억달러에 포함, 백악관은 "총 3650억달러" 주장
+- TSMC는 착공식에서 말한 1000억달러가 신규 투자가 아니라고 밝혔다.
+- 회사는 애리조나 공식 투자액이 여전히 2650억달러라고 했다.
+- 트럼프 대통령과 백악관 관계자는 총액을 3650억달러라고 말했다.
+
+[상세](../../../articles/2026/12/05/tsmc-arizona-investment-265b-clarification.md) · [원문](https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464) · Reuters(Investing.com), CNBC
+
+### 젠슨 황, 12월 10일 하원 정보위 비공개 청문회 출석…하원 증언 녹취록엔 "기억나지 않는다" 138번
+- 젠슨 황 CEO가 12월 10일 하원 정보위 기밀 청문회에 나온다.
+- 공개된 녹취록에서 그는 칩 밀반출이 있었다는 점을 인정했다.
+- 하원 집계로 "기억나지 않는다"는 답이 138번 나왔다.
+
+[상세](../../../articles/2026/12/05/nvidia-huang-house-intelligence-hearing-dec10.md) · [원문](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html) · CNBC, Reuters(Investing.com)
+
+### 파키스탄 배릭 레코디크 광산 피습…무장세력이 외국인 포함 인질 억류, 배릭 주가 시간외 1% 미만 하락
+- 배릭이 운영하는 파키스탄 레코디크 광산 캠프가 공격을 받았다.
+- 군 관계자는 인질이 3~4명이고 사상자는 없다고 말했다.
+- 배릭 주가는 12월 4일 시간외 거래에서 1% 미만 내렸다.
+
+[상세](../../../articles/2026/12/05/barrick-reko-diq-attack-pakistan-hostages.md) · [원문](https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269) · Reuters(Investing.com), Seeking Alpha
